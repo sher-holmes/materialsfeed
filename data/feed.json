@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:27:21.415292+00:00",
+  "updated_at": "2026-12-05T05:36:16.643286+00:00",
   "sources_total": 35,
   "sources_ok": 31,
   "sources_failed": 4,
@@ -420,6 +420,61 @@
       "published": "2026-12-04T00:00:00+00:00",
       "title_zh": "使用共用控制穿梭連結在半導體量子位元暫存器之間分配糾纏",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41565-026-02319-6/MediaObjects/41565_2026_2319_Fig1_HTML.png",
+      "image_checked": true
+    },
+    {
+      "title": "When polymers learn to adapt",
+      "link": "https://www.nature.com/articles/s41563-026-02836-8",
+      "summary": "Nature Materials, Published online: 04 December 2026; doi:10.1038/s41563-026-02836-8Adapt-ring networks respond to mechanical strain and environmental molecular inputs through network reorganization and growth, encoding…",
+      "source": "Nature Materials",
+      "category": "general",
+      "published": "2026-12-04T00:00:00+00:00",
+      "title_zh": "當聚合物學會適應時",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02836-8/MediaObjects/41563_2026_2836_Fig1_HTML.png",
+      "image_checked": true
+    },
+    {
+      "title": "Quantum entanglement in two-dimensional materials",
+      "link": "https://www.nature.com/articles/s41563-026-02807-z",
+      "summary": "Nature Materials, Published online: 04 December 2026; doi:10.1038/s41563-026-02807-zQuantum entanglement between a single electron spin and a nearby 13C nuclear spin accelerates progress in quantum technologies with…",
+      "source": "Nature Materials",
+      "category": "general",
+      "published": "2026-12-04T00:00:00+00:00",
+      "title_zh": "二維材料中的量子糾纏",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02807-z/MediaObjects/41563_2026_2807_Fig1_HTML.png",
+      "image_checked": true
+    },
+    {
+      "title": "Photopolymerization-based in vivo printing of organic bioelectronics",
+      "link": "https://www.nature.com/articles/s41563-026-02809-x",
+      "summary": "Nature Materials, Published online: 04 December 2026; doi:10.1038/s41563-026-02809-xA non-invasive strategy for the in vivo printing of biodegradable bioelectronics using near-infrared light is reported, enabling…",
+      "source": "Nature Materials",
+      "category": "general",
+      "published": "2026-12-04T00:00:00+00:00",
+      "title_zh": "基於光聚合的有機生物電子體內列印",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02809-x/MediaObjects/41563_2026_2809_Fig1_HTML.png",
+      "image_checked": true
+    },
+    {
+      "title": "Room-temperature quantum entanglement in a van der Waals material",
+      "link": "https://www.nature.com/articles/s41563-026-02805-1",
+      "summary": "Nature Materials, Published online: 04 December 2026; doi:10.1038/s41563-026-02805-1Strong hyperfine interaction between an electron spin and a nuclear spin in hexagonal boron nitride enables room-temperature quantum…",
+      "source": "Nature Materials",
+      "category": "general",
+      "published": "2026-12-04T00:00:00+00:00",
+      "title_zh": "范德瓦耳材料中的室溫量子糾纏",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02805-1/MediaObjects/41563_2026_2805_Fig1_HTML.png",
+      "image_checked": true
+    },
+    {
+      "title": "Special Issue Featuring Papers from the Asian Thermal Spray Conference (ATSC) 2025",
+      "link": "https://link.springer.com/article/10.1007/s11666-026-02375-3",
+      "summary": "",
+      "source": "Journal of Thermal Spray Technology",
+      "category": "coating",
+      "published": "2026-12-04T00:00:00+00:00",
+      "title_zh": "2025 年亞洲熱噴塗會議 (ATSC) 論文專刊",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs11666-026-02375-3/MediaObjects/11666_2026_2375_Figa_HTML.jpg",
       "image_checked": true
     },
     {
@@ -2458,6 +2513,17 @@
       "image_checked": true
     },
     {
+      "title": "Humidity-responsive self-healing metal-amino acid glass with reversible glass-gel-sol transition and remarkable adhesive performance",
+      "link": "https://link.springer.com/article/10.1007/s40843-026-4489-5",
+      "summary": "近年来, 基于生物分子的非共价玻璃态材料因其多功能性和可 降解性而受到日益广泛的关注. 本文报道了一种湿度响应型金属-氨基 酸(MAA)玻璃. 该材料在吸湿过程中, 可通过氨基酸基团与水分子之间 氢键的重新构筑实现自修复; 产生裂纹的玻璃仅需暴露于适宜湿度的 空气中, 即可实现自主修复. 更重要的是, 在可控水合条件下, MAA玻 璃可发生可逆的玻璃-凝胶-溶胶状态转变, 且整个过程中未观察到晶体 形成,…",
+      "source": "Science China Materials",
+      "category": "general",
+      "published": "2026-12-01T00:00:00+00:00",
+      "title_zh": "具有可逆玻璃-凝膠-溶膠轉化和出色黏著性能的濕敏自修復金屬-胺基酸玻璃",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs40843-026-4489-5/MediaObjects/40843_2026_4489_Fig1_HTML.jpg",
+      "image_checked": true
+    },
+    {
       "title": "Bioprinting‐Assisted Tissue Assembly of Volumetric Liver Grafts With Multiscale Vascular Organization",
       "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75875?af=R",
       "summary": "Advanced Materials, EarlyView.",
@@ -2620,6 +2686,17 @@
       "published": "2026-11-30T00:00:00+00:00",
       "title_zh": "超越光電極最佳化：碳酸氫鹽作為生物光電催化 C–H 官能化之活性電解質介體",
       "image": "https://media.springernature.com/full/springer-static/cover-hires/journal/40843",
+      "image_checked": true
+    },
+    {
+      "title": "Protonation-mediated microstructure tuning of aramid nanofiber frameworks enabling crystallization-suppressed solid polymer electrolytes for lithium metal batteries",
+      "link": "https://link.springer.com/article/10.1007/s40843-026-4558-8",
+      "summary": "聚氧化乙烯(PEO)基固态聚合物电解质具有良好的柔韧性和界 面相容性, 但其高结晶度、低离子电导率及较弱的机械性能限制了实 际应用. 本研究通过调节质子化条件控制芳纶纳米纤维(ANF)骨架的 微结构, 并结合相场模拟与实验研究骨架形貌对离子传输和锂沉积行 为的影响. 水/乙醇质子化体系形成了疏松且相互连通的ANF骨架, 可 促进PEO/双三氟甲烷磺酰亚胺锂(LiTFSI)均匀浸润、抑制PEO结晶并 改善锂离子传输.…",
+      "source": "Science China Materials",
+      "category": "general",
+      "published": "2026-11-30T00:00:00+00:00",
+      "title_zh": "透過質子化調節芳族聚醯胺奈米纖維骨架的微結構，實現適用於鋰金屬電池的結晶抑制型固態聚合物電解質",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs40843-026-4558-8/MediaObjects/40843_2026_4558_Fig1_HTML.jpg",
       "image_checked": true
     },
     {
@@ -2905,171 +2982,6 @@
       "category": "general",
       "published": "2026-11-28T05:16:34+00:00",
       "title_zh": "在有機材料中實現長效持久發光，用於光調變電子器件",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Atomic‐Scale Understanding of Ferroelectric Materials Enabled by Multimodal 4D‐STEM",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79938?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-11-28T05:15:44+00:00",
-      "title_zh": "透過多模態 4D-STEM 對鐵電材料進行原子級的深入瞭解",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Quadruple Roles of Graphene Oxide in Regulating the Properties of Interpenetrating Network Hydrogel Foam for Robust Tactile Sensing and Accurate Gesture Decoding",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79822?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-11-28T05:13:27+00:00",
-      "title_zh": "石墨烯氧化物在調節互穿網路水凝膠泡沫特性以實現穩健的觸覺感測和準確的手勢解碼方面的四重作用",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Spatially Partitioned Entropy Engineering for Ultrastrong Yet Highly Extensible Eutectogels",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79903?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-11-28T05:11:08+00:00",
-      "title_zh": "用於超強且高度可延展共晶凝膠的空間分區熵工程",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Identification of Annexin as a Factor in High‐Magnesian Calcite Formation in Adult Sea Urchin Hard Tissues",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79866?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-11-28T05:09:57+00:00",
-      "title_zh": "鑑別膜聯蛋白在成年海膽硬組織中形成高鎂方解石的因素",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Sharp‐Interface NbOx/HfO2 Bilayer Memristor Enabling Multilevel States and Synaptic Plasticity for Neuromorphic Computing",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79872?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-11-28T05:08:19+00:00",
-      "title_zh": "實現神經形態運算多級狀態與突觸可塑性的銳界面 NbOx/HfO2 雙層記憶電阻器",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Photopolymerization‐Induced Stress Fields for Directing Microdomain Patterned Alignment of Liquid Crystals",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79918?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-11-28T05:08:17+00:00",
-      "title_zh": "光聚合誘導應力場引導液晶微疇域的定向排列",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Strong and Tough Sustainable Polyurethane Elastomers With Protein‐Inspired Non‐Random Supramolecular Organization",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79908?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-11-28T05:06:00+00:00",
-      "title_zh": "具有受蛋白質啟發的非隨機超分子結構的堅韌耐用型永續聚氨酯彈性體",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Breaking the Trade‐Off Between Mechanical Property, Resistance and Bubble Point Pressure: P.D.D.A. Functionalized PSU/ZrO2 Composite Anion Exchange Membranes",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79746?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-11-28T05:04:29+00:00",
-      "title_zh": "打破機械性質、耐受性和氣泡點壓力之間的權衡：P.D.D.A.官能化PSU/ZrO2複合陰離子交換膜",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Skin‐Integrated Physical Unclonable Functions for Multimodal Optical Authentication Via Stochastic Polydopamine Polymerization",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79832?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-11-28T05:03:33+00:00",
-      "title_zh": "透過隨機聚多巴胺聚合實現多模態光學身份驗證的皮膚整合式物理不可複製函數",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Simultaneous Digital Communication and Deformation Sensing Over a Single Stretchable Interconnect",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79894?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-11-28T05:01:20+00:00",
-      "title_zh": "透過單一可伸縮互連實現同步數位通訊與變形感測",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Ru Cluster‐Induced Dynamic Interfacial Evolution and Active‐Site Switching for Industrial‐Current‐Density AEM Water Electrolysis",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79999?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-11-28T05:00:13+00:00",
-      "title_zh": "用於工業電流密度 AEM 水電解的釕叢集誘導動態界面演化與活性位點切換",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Compositional Grading for Selective Grain Boundary Passivation and Suppressed Electron Scattering in Co–Pd Thin Films",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79962?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-11-28T04:59:19+00:00",
-      "title_zh": "用於選擇性晶界鈍化和抑制 Co–Pd 薄膜中電子散射的成分分級",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Peptide‐Engineered Aqueous Circularly Polarized Luminescence via Supramolecular Self‐Assembly: Design Strategies, Mechanistic Insights, and Biomedical Prospects",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75862?af=R",
-      "summary": "Advanced Materials, EarlyView.",
-      "source": "Advanced Materials",
-      "category": "general",
-      "published": "2026-11-28T04:31:02+00:00",
-      "title_zh": "透過超分子自組裝實現胜肽工程化水性圓偏振發光：設計策略、機制洞察與生物醫學前景",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Ultralow‐Temperature Direct Growth of High‐Quality Multilayer h‐BN Films on Diverse Substrates",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75863?af=R",
-      "summary": "Advanced Materials, EarlyView.",
-      "source": "Advanced Materials",
-      "category": "general",
-      "published": "2026-11-28T04:29:02+00:00",
-      "title_zh": "在多種基板上超低溫直接生長高品質多層 h‐BN 薄膜",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Lanthanide and Carbon Dot Hybrids (Ln&CDs) for Sensing: A Unified Structure–Synthesis–Application Framework and Rational Design Toolbox",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75892?af=R",
-      "summary": "Advanced Materials, EarlyView.",
-      "source": "Advanced Materials",
-      "category": "general",
-      "published": "2026-11-28T04:27:00+00:00",
-      "title_zh": "用於感測的鑭系元素與碳點複合材料 (Ln&CDs)：統一的結構–合成–應用框架與合理設計工具箱",
       "image": null,
       "image_checked": true
     },
@@ -4401,6 +4313,94 @@
       "category": "general",
       "published": null,
       "title_zh": "從框架化學到設備性能： UiO-66-NH<sub> 2</sub>作為能量儲存和傳感的多功能平臺",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Polarization-selective photodetection in 2D materials and van der Waals heterostructures: mechanisms, devices engineering and applications",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004268?dgcid=rss_sd_all",
+      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Mizna Naseem, Muhammad Tahir, Hui Tang, Fazal Ul Nisa, Esha Maqbool, Waheed Ahmad, Dan Lu, Yixin Wang, Maria Ahmed, Wenlong Cai, Wenwu Wang,…",
+      "source": "Materials Today",
+      "category": "general",
+      "published": null,
+      "title_zh": "二維材料與范德瓦爾斯異質結構中的偏振選擇性光檢測：機制、器件工程與應用",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Bioorthogonal chemistry in nanomedicine for precise tumor targeting, <em>in situ</em> assembly and intelligent activation",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004414?dgcid=rss_sd_all",
+      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Qianhui Jin, Haiyu Zhao, Junyu Zhang, Jin Sun, Zhonggui He, Bingjun Sun, Yixin Sun",
+      "source": "Materials Today",
+      "category": "general",
+      "published": null,
+      "title_zh": "奈米醫學中的生物正交化學，用於精準靶向腫瘤、<em>原位</em>組裝與智慧活化",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Autonomous probe microscopy with robust bag-of-features multi-objective Bayesian optimization: Pareto-front mapping of nanoscale structure–property trade-offs",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004232?dgcid=rss_sd_all",
+      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Kamyar Barakati, Haochen Zhu, C. Charlotte Buchanan, Dustin A Gilbert, Philip Rack, Sergei V. Kalinin",
+      "source": "Materials Today",
+      "category": "general",
+      "published": null,
+      "title_zh": "具有穩健的特徵集多目標貝氏最佳化的自主探針顯微鏡：奈米級結構－性質權衡的帕雷托前沿對應",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "A review: 10th anniversary of carbyne nanocrystal synthesis",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004256?dgcid=rss_sd_all",
+      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Guowei Yang",
+      "source": "Materials Today",
+      "category": "general",
+      "published": null,
+      "title_zh": "綜述：碳炔奈米晶體合成 10 週年",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Self-assembled DNA nanomaterials for advanced therapies",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004177?dgcid=rss_sd_all",
+      "summary": "Publication date: December 2026Source: Materials Today, Volume 101Author(s): Zhimei He, Bing Liu, Zixiao Yang, Lei Gao, Qifeng Zhu, Lei Wang, Yao Ma, Jie Chao",
+      "source": "Materials Today",
+      "category": "general",
+      "published": null,
+      "title_zh": "用於先進療法的自組裝 DNA 奈米材料",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Innovative metallic and metal-composite materials for the first wall of thermonuclear reactors: perspectives and critical overview",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126003901?dgcid=rss_sd_all",
+      "summary": "Publication date: December 2026Source: Materials Today, Volume 101Author(s): Igor Levchenko, Claudia Riccardi, Hector Eduardo Roman, Oleg Baranov, Uros Cvelbar, Shuyan Xu, Michael Keidar, Katia Alexander",
+      "source": "Materials Today",
+      "category": "general",
+      "published": null,
+      "title_zh": "用於熱核反應爐第一壁的創新金屬和金屬複合材料：展望與關鍵性概述",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Ultrafast extreme ultraviolet photonics: from emission to manipulation",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126003913?dgcid=rss_sd_all",
+      "summary": "Publication date: December 2026Source: Materials Today, Volume 101Author(s): Vida Nooshnab, Arash Ahmadivand",
+      "source": "Materials Today",
+      "category": "general",
+      "published": null,
+      "title_zh": "超快極紫外光子學：從發射到操縱",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "MAX phases – Past, present, and future: From traditional ternary compounds to advanced chemical ordering in multinary compounds",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126003743?dgcid=rss_sd_all",
+      "summary": "Publication date: December 2026Source: Materials Today, Volume 101Author(s): Martin Dahlqvist, Johanna Rosen",
+      "source": "Materials Today",
+      "category": "general",
+      "published": null,
+      "title_zh": "MAX 相 – 過去、現在與未來：從傳統三元化合物到多元化合物中的先進化學有序性",
       "image": null,
       "image_checked": true
     }
