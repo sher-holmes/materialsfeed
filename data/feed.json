@@ -1,9 +1,174 @@
 {
-  "updated_at": "2026-12-06T05:14:10.863058+00:00",
+  "updated_at": "2026-12-07T05:37:27.961854+00:00",
   "sources_total": 35,
-  "sources_ok": 30,
-  "sources_failed": 5,
+  "sources_ok": 31,
+  "sources_failed": 4,
   "items": [
+    {
+      "title": "Lattice‐Confined Pt Single Atoms in Cu2O to Enhance the Stability against Deactivation in Formaldehyde Electrooxidation",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80077?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T11:23:12+00:00",
+      "title_zh": "Cu2O 中受晶格約束的鉑單原子可增強甲醛電氧化的抗失活穩定性",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Revealed Mechanisms of the Suppression of the Electrical Conductivity by Manganese Doping in a Lead‐Free BiFeO3‐Based Piezoelectric System",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80016?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T11:14:40+00:00",
+      "title_zh": "在無鉛鉍鐵氧體 (BiFeO3) 基壓電系統中，透過摻雜錳來抑制電導率的機制已揭示",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Multifunctional Hard–Soft Interfaces in Shape‐Morphing Armored Skin of Porcupinefish",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80025?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T11:10:42+00:00",
+      "title_zh": "刺鲀變形裝甲皮膚中的多功能硬軟介面",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Persistent Hydration Regulates H2O Dynamics for Wide‐Temperature Aqueous Zinc Batteries",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80097?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T11:07:56+00:00",
+      "title_zh": "持續水合作用調節廣溫水系鋅電池的 H2O 動態",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Local Symmetry Breaking in N,S‐Heterocyclic Donor–Acceptor Conjugated Microporous Polymers Enables Built‐in Electric Field‐Driven Ultrafast Photoreductive Dehalogenation",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80026?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T11:05:19+00:00",
+      "title_zh": "N、S-雜環供體–受體共軛微孔聚合物中的局部對稱性破壞實現了內建電場驅動的超快速光還原脫鹵反應",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Synergistic Cyano Functionalization Enables Multi‐Scale‐Regulated Organic Photothermal Materials for Efficient Solar‐Thermal Conversion",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80079?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T11:04:00+00:00",
+      "title_zh": "協同氰基官能化實現多尺度調節有機光熱材料，以實現高效太陽能-熱能轉換",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "A Surface‐Embedded Short‐Range‐Ordered Layer Enables High‐Voltage Cycling Stability of LiCoO2 Cathodes",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80085?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T11:02:38+00:00",
+      "title_zh": "表面嵌入式短程有序層實現 LiCoO2 正極的高電壓循環穩定性",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Correction to “Bioinspired Integration of Naturally Occurring Molecules towards Universal and Smart Antibacterial Coatings”",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.78778?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T10:58:23+00:00",
+      "title_zh": "「仿生整合天然分子，實現通用型智慧抗菌塗層」的更正",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Bubble Force‐Chain Networks Enable Highly Concentrated Liquid Metal Inks for Printed Flexible Electronics",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80045?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T10:55:28+00:00",
+      "title_zh": "氣泡力鏈網路實現高濃度液態金屬油墨用於列印柔性電子產品",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Nanoparticle Engineering of Water‐Processable Poly(3‐hexylthiophene) Enables High‐Performance Organic Electrochemical Transistors",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80088?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T10:51:48+00:00",
+      "title_zh": "可水處理聚(3-己基噻吩)的奈米顆粒工程實現了高性能有機電化學電晶體",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Ligand‐Modified ZIF Enables Interstitial Engineering for Core‐to‐Interface Electronic Modulation in Lithium–Sulfur Batteries",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80123?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T10:48:17+00:00",
+      "title_zh": "配體修飾的 ZIF 可實現間隙工程，從而實現鋰硫電池中從核心到介面的電子調變",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Plasmonically‐Modified Zeolite Sorbents for Rapid Photothermal CO2 Regeneration",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79910?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T10:44:20+00:00",
+      "title_zh": "用於快速光熱 CO2 再生的表面電漿改質沸石吸附劑",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Band‐Tunable Bi2Te3‐xSex/AlOx/Si vdW Heterojunctions via Alloy Engineering for Broadband Photodetection and Intelligent Mid‐Infrared Imaging",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80102?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T10:42:28+00:00",
+      "title_zh": "透過合金工程實現寬頻光檢測與智慧中紅外成像的能帶可調 Bi2Te3‐xSex/AlOx/Si 范德瓦耳異質接面",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Titanium Vacancies Boost Oxygen‐Centered Hole Utilization Over Au/TiO2 for Photocatalytic Oxidative Coupling of Methane to C2+ Hydrocarbons",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80116?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T10:38:54+00:00",
+      "title_zh": "鈦空位提高 Au/TiO2 上以氧為中心的空穴利用率，用於甲烷光催化氧化偶聯生成 C2+ 烴",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Engineering Bulk Sodium Ion Concentration in High‐Entropy Sodium Halide Solid Electrolytes to Enable Amorphous Secondary Phase Evolution for Durable All‐Solid‐State Sodium Batteries",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80129?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-05T10:35:54+00:00",
+      "title_zh": "在高熵鹵化鈉固態電解質中調節體相鈉離子濃度，以實現非晶態次相演化，從而實現耐用的全固態鈉電池",
+      "image": null,
+      "image_checked": true
+    },
     {
       "title": "Correction to “Smart and Multifunctional Fiber‐Reinforced Composites of 2D Heterostructure‐Based Textiles”",
       "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80071?af=R",
@@ -2865,6 +3030,17 @@
       "image_checked": true
     },
     {
+      "title": "Pt single atoms on SnO<sub><i>x</i></sub>-embedded carbon for direct-pathway methanol electrooxidation",
+      "link": "https://link.springer.com/article/10.1007/s40843-026-4541-7",
+      "summary": "单原子催化剂已成为一类具有催化甲醇电氧化反应(MOR)的材 料, 而其催化活性在很大程度上取决于Pt单原子的局部配位环境. 在本 研究中, 我们通过氧化锡(SnOx)或碳载体调控Pt的局部配位环境. 碳载 SnOx嵌入Pt单原子催化剂(Pt1@SnOx/VXC-72)主要表现为Pt–O配位, 而Pt1+SnOx/VXC-72则主要表现为Pt–C配位. 与Pt1+SnOx/VXC-72和商 业Pt/C相比,…",
+      "source": "Science China Materials",
+      "category": "general",
+      "published": "2026-12-01T00:00:00+00:00",
+      "title_zh": "用於直接途徑甲醇電氧化的 SnO<sub> <i>x</i> </sub>嵌入碳上的單原子鉑",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs40843-026-4541-7/MediaObjects/40843_2026_4541_Fig1_HTML.jpg",
+      "image_checked": true
+    },
+    {
       "title": "Bioprinting‐Assisted Tissue Assembly of Volumetric Liver Grafts With Multiscale Vascular Organization",
       "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75875?af=R",
       "summary": "Advanced Materials, EarlyView.",
@@ -2884,171 +3060,6 @@
       "published": "2026-11-30T13:10:46+00:00",
       "title_zh": "用於晶片上與自由空間光學互連的單片整合式閘極驅動巨型與微型二極體",
       "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Boundary Interphases in Solid‐State Batteries: From Structural Defects to Design Elements",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71878?af=R",
-      "summary": "Advanced Energy Materials, EarlyView.",
-      "source": "Advanced Energy Materials",
-      "category": "general",
-      "published": "2026-11-30T04:00:14+00:00",
-      "title_zh": "固態電池中的界面：從結構缺陷到設計元素",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Dual‐Functional Interfacial Molecular Bridge for Efficient and Stable Inverted Perovskite Solar Cells",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71884?af=R",
-      "summary": "Advanced Energy Materials, EarlyView.",
-      "source": "Advanced Energy Materials",
-      "category": "general",
-      "published": "2026-11-30T02:41:35+00:00",
-      "title_zh": "用於高效且穩定的反式鈣鈦礦太陽能電池的雙功能介面分子橋",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Carbon Corrosion in Electrochemical Energy Storage Systems: The Hidden Barrier to Long‐Term Stability",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71891?af=R",
-      "summary": "Advanced Energy Materials, EarlyView.",
-      "source": "Advanced Energy Materials",
-      "category": "general",
-      "published": "2026-11-30T02:40:10+00:00",
-      "title_zh": "電化學儲能系統中的碳腐蝕：長期穩定的隱性障礙",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Structural plasticity of a dissipative neuromorphic material enables temporal information processing",
-      "link": "https://www.nature.com/articles/s41565-026-02333-8",
-      "summary": "Nature Nanotechnology, Published online: 30 November 2026; doi:10.1038/s41565-026-02333-8Electrically fuelled dissipative self-assembly of redox-active nanoparticles generates a neuromorphic material with structural…",
-      "source": "Nature Nanotechnology",
-      "category": "general",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title_zh": "耗散神經形態材料的結構可塑性實現了時間資訊處理",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41565-026-02333-8/MediaObjects/41565_2026_2333_Fig1_HTML.png",
-      "image_checked": true
-    },
-    {
-      "title": "Shape-adaptive bioelectronics via reversible solid–liquid transitions",
-      "link": "https://www.nature.com/articles/s41565-026-02318-7",
-      "summary": "Nature Nanotechnology, Published online: 30 November 2026; doi:10.1038/s41565-026-02318-7Fully assembled bioelectronics based on supramolecular insulators, semiconductors and conductors reversibly become liquid-like…",
-      "source": "Nature Nanotechnology",
-      "category": "general",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title_zh": "透過可逆固液轉態實現形狀自適應生物電子學",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41565-026-02318-7/MediaObjects/41565_2026_2318_Fig1_HTML.png",
-      "image_checked": true
-    },
-    {
-      "title": "Stimuli-responsive delivery of pathogen-primed vesicles across the lung barrier reduces intracellular mycobacterial infection",
-      "link": "https://www.nature.com/articles/s41565-026-02332-9",
-      "summary": "Nature Nanotechnology, Published online: 30 November 2026; doi:10.1038/s41565-026-02332-9Stimuli-responsive nanoparticles ferry pathogen-primed extracellular vesicles across the lung barrier, enabling delivery to…",
-      "source": "Nature Nanotechnology",
-      "category": "general",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title_zh": "透過肺部屏障以刺激反應方式遞送經病原體誘導的囊泡，可減少細胞內分枝桿菌感染。",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41565-026-02332-9/MediaObjects/41565_2026_2332_Fig1_HTML.png",
-      "image_checked": true
-    },
-    {
-      "title": "Polymer-based and nanocomposite coatings for enhancing concrete durability: transport barriers, interface stability, aging, and field translation",
-      "link": "https://link.springer.com/article/10.1007/s11998-026-01421-7",
-      "summary": "Concrete deterioration commonly initiates at the exposed surface, where liquid water, dissolved ions, and gases enter through connected pores, microcracks, and defects. This review critically evaluates polymer-based and…",
-      "source": "Journal of Coatings Technology and Research",
-      "category": "coating",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title_zh": "用於提高混凝土耐久性的聚合物基與奈米複合材料塗層：傳輸屏障、介面穩定性、老化與現場應用",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs11998-026-01421-7/MediaObjects/11998_2026_1421_Fig1_HTML.png",
-      "image_checked": true
-    },
-    {
-      "title": "Waterborne coatings with bioactive terpenoid-functionalized biosilica: a sustainable platform for next-generation of hygienic protective materials",
-      "link": "https://link.springer.com/article/10.1007/s11998-026-01458-8",
-      "summary": "Waterborne coatings with enhanced resistance to biodeterioration were developed using a bioactive terpenoid-functionalized additive based on diatomaceous biosilica. The antimicrobial potential of selected terpenoid…",
-      "source": "Journal of Coatings Technology and Research",
-      "category": "coating",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title_zh": "含有生物活性類萜官能化生物二氧化矽的水性塗料：用於下一代衛生防護材料的可持續平台",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs11998-026-01458-8/MediaObjects/11998_2026_1458_Figa_HTML.jpg",
-      "image_checked": true
-    },
-    {
-      "title": "Urushiol mediated inhibition of corrosive species diffusion within epoxy resin matrix and enhanced corrosion resistance",
-      "link": "https://link.springer.com/article/10.1007/s11998-026-01384-9",
-      "summary": "Urushiol, the main active monomer of lacquer, has been widely used to modify synthetic resins to enhance the corrosion resistance. However, the mechanism by which urushiol inhibits the diffusion of corrosive species…",
-      "source": "Journal of Coatings Technology and Research",
-      "category": "coating",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title_zh": "漆酚介導的抑制腐蝕性物質在環氧樹脂基體內的擴散，並增強耐腐蝕性",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs11998-026-01384-9/MediaObjects/11998_2026_1384_Fig1_HTML.png",
-      "image_checked": true
-    },
-    {
-      "title": "Properties and thermal insulation mechanism of sodium polyacrylate modified water glass intumescent coating for power battery fire protection",
-      "link": "https://link.springer.com/article/10.1007/s11998-026-01379-6",
-      "summary": "Ensuring thermal and electrical safety of power batteries remains a challenge. This study develops a novel intumescent fire-resistant coating (IFRC) based on water glass (WG) and sodium polyacrylate (PAAS) to improve…",
-      "source": "Journal of Coatings Technology and Research",
-      "category": "coating",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title_zh": "用於動力電池防火的聚丙烯酸鈉改性水玻璃膨脹塗料的性質與隔熱機制",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs11998-026-01379-6/MediaObjects/11998_2026_1379_Fig1_HTML.png",
-      "image_checked": true
-    },
-    {
-      "title": "Enhancing the thermal and photostability of Lithol Rubine via boron nitride nanosheets",
-      "link": "https://link.springer.com/article/10.1007/s11998-026-01396-5",
-      "summary": "Lithol Rubine (PR57:1) is a widely commercialized organic pigment with established applications in printing inks, coatings, and plastics, yet its performance is fundamentally constrained by the inherent stability…",
-      "source": "Journal of Coatings Technology and Research",
-      "category": "coating",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title_zh": "透過氮化硼奈米片提升立陶魯賓的熱穩定性和光穩定性",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs11998-026-01396-5/MediaObjects/11998_2026_1396_Fig1_HTML.png",
-      "image_checked": true
-    },
-    {
-      "title": "<i>Journal of Thermal Spray Technology</i> Editorial Team Members Honored at IMAT 2026",
-      "link": "https://link.springer.com/article/10.1007/s11666-026-02381-5",
-      "summary": "",
-      "source": "Journal of Thermal Spray Technology",
-      "category": "coating",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title_zh": "<i>《熱噴塗技術期刊</i>》編輯團隊成員在 IMAT 2026 上獲表彰",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs11666-026-02381-5/MediaObjects/11666_2026_2381_Figa_HTML.jpg",
-      "image_checked": true
-    },
-    {
-      "title": "Beyond photoelectrode optimization: bicarbonate as an active electrolyte mediator for biophotoelectrocatalytic C–H functionalization",
-      "link": "https://link.springer.com/article/10.1007/s40843-026-4678-1",
-      "summary": "",
-      "source": "Science China Materials",
-      "category": "general",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title_zh": "超越光電極最佳化：碳酸氫鹽作為生物光電催化 C–H 官能化之活性電解質介體",
-      "image": "https://media.springernature.com/full/springer-static/cover-hires/journal/40843",
-      "image_checked": true
-    },
-    {
-      "title": "Protonation-mediated microstructure tuning of aramid nanofiber frameworks enabling crystallization-suppressed solid polymer electrolytes for lithium metal batteries",
-      "link": "https://link.springer.com/article/10.1007/s40843-026-4558-8",
-      "summary": "聚氧化乙烯(PEO)基固态聚合物电解质具有良好的柔韧性和界 面相容性, 但其高结晶度、低离子电导率及较弱的机械性能限制了实 际应用. 本研究通过调节质子化条件控制芳纶纳米纤维(ANF)骨架的 微结构, 并结合相场模拟与实验研究骨架形貌对离子传输和锂沉积行 为的影响. 水/乙醇质子化体系形成了疏松且相互连通的ANF骨架, 可 促进PEO/双三氟甲烷磺酰亚胺锂(LiTFSI)均匀浸润、抑制PEO结晶并 改善锂离子传输.…",
-      "source": "Science China Materials",
-      "category": "general",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title_zh": "透過質子化調節芳族聚醯胺奈米纖維骨架的微結構，實現適用於鋰金屬電池的結晶抑制型固態聚合物電解質",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs40843-026-4558-8/MediaObjects/40843_2026_4558_Fig1_HTML.jpg",
-      "image_checked": true
-    },
-    {
-      "title": "Multifunctional integrated circuit fibers enabled by programmable microfluidic spinning",
-      "link": "https://link.springer.com/article/10.1007/s40843-026-4690-x",
-      "summary": "",
-      "source": "Science China Materials",
-      "category": "general",
-      "published": "2026-11-30T00:00:00+00:00",
-      "title_zh": "透過可程式化微流體紡絲技術實現的多功能整合電路纖維",
-      "image": "https://media.springernature.com/full/springer-static/cover-hires/journal/40843",
       "image_checked": true
     },
     {
@@ -4390,17 +4401,6 @@
       "category": "general",
       "published": null,
       "title_zh": "二維材料與范德瓦爾斯異質結構中的偏振選擇性光檢測：機制、器件工程與應用",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Bioorthogonal chemistry in nanomedicine for precise tumor targeting, <em>in situ</em> assembly and intelligent activation",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004414?dgcid=rss_sd_all",
-      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Qianhui Jin, Haiyu Zhao, Junyu Zhang, Jin Sun, Zhonggui He, Bingjun Sun, Yixin Sun",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "奈米醫學中的生物正交化學，用於精準靶向腫瘤、<em>原位</em>組裝與智慧活化",
       "image": null,
       "image_checked": true
     }
