@@ -1,9 +1,372 @@
 {
-  "updated_at": "2026-12-19T03:42:12.653448+00:00",
+  "updated_at": "2026-12-20T03:12:15.798359+00:00",
   "sources_total": 35,
   "sources_ok": 31,
   "sources_failed": 4,
   "items": [
+    {
+      "title": "Electrochemical‐Kinetics‐Regulated CoNi‐LDH With H‐Vacancy Related Local Environments for Coupled H+ and NH4+ Storage",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77270?af=R",
+      "summary": "Small, EarlyView.",
+      "source": "Small",
+      "category": "general",
+      "published": "2026-12-19T05:47:25+00:00",
+      "title_zh": "具有與 H 空位相關的局部環境、用於耦合 H+ 和 NH4+ 儲存的電化學動力學調節型 CoNi‐LDH",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Hollow Mesoporous Carbon Sphere Encapsulated Deficient CoMoS Nanosheets Toward Efficient and Durable Hydrodeoxygenation of Biomass Platform Molecules",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77119?af=R",
+      "summary": "Small, EarlyView.",
+      "source": "Small",
+      "category": "general",
+      "published": "2026-12-19T05:38:28+00:00",
+      "title_zh": "中空介孔碳球封裝的缺陷型 CoMoS 奈米片用於生物質平台分子的高效和持久加氫脫氧",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Challenge‐driven progress in scalable solution processing of perovskite for commercialization of perovskite/silicon tandem solar cells",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/inf2.70209?af=R",
+      "summary": "InfoMat, EarlyView.",
+      "source": "InfoMat",
+      "category": "general",
+      "published": "2026-12-19T02:42:32+00:00",
+      "title_zh": "在鈣鈦礦的可擴展解決方案處理方面，透過挑戰驅動的進展，實現鈣鈦礦／矽疊層太陽能電池的商業化",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Protecting Solid‐State Polymer Batteries From Thermal Impact by Smartly Braking Their Li+ Transport Kinetics",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77217?af=R",
+      "summary": "Small, EarlyView.",
+      "source": "Small",
+      "category": "general",
+      "published": "2026-12-18T19:50:40+00:00",
+      "title_zh": "透過智慧型抑制鋰離子 (Li+) 傳輸動力學，保護固態聚合物電池免受熱衝擊影響",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Hierarchical Three‐Dimensional Mulberry Fiber Networks for Tactile Sensors With High Sensitivity and Wide Pressure Range",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77234?af=R",
+      "summary": "Small, EarlyView.",
+      "source": "Small",
+      "category": "general",
+      "published": "2026-12-18T12:45:38+00:00",
+      "title_zh": "用於高靈敏度和寬壓力範圍觸覺感測器的分層三維桑蠶絲纖維網路",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Spatial Exclusion Enables 4.8 V High‐Voltage Fast‐Charging Li‐Rich Manganese Oxide Batteries",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71825?af=R",
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "source": "Advanced Energy Materials",
+      "category": "general",
+      "published": "2026-12-18T12:20:22+00:00",
+      "title_zh": "空間排斥技術實現 4.8 V 高電壓快速充電富鋰錳氧化物電池",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "π‐Backdonation‐Mediated d–p Coupling Accelerates Oxygen Reduction on Fe/Ga Dual Single‐Atom Catalysts",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77227?af=R",
+      "summary": "Small, EarlyView.",
+      "source": "Small",
+      "category": "general",
+      "published": "2026-12-18T12:18:22+00:00",
+      "title_zh": "π‐回饋作用介導的 d–p 耦合加速了 Fe/Ga 雙單原子催化劑上的氧還原反應",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Microstructural Origins and Design of Stable NaSICON Membranes for Aqueous Flow Batteries",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71754?af=R",
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "source": "Advanced Energy Materials",
+      "category": "general",
+      "published": "2026-12-18T12:15:07+00:00",
+      "title_zh": "用於水性流電池的穩定 NaSICON 膜的微結構起源與設計",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "High‐Entropy Porous Liquid Electrolytes for Metal‐Gas Batteries: Coupling Permanent Porosity with Entropy‐Engineered Solvation",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71966?af=R",
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "source": "Advanced Energy Materials",
+      "category": "general",
+      "published": "2026-12-18T12:09:40+00:00",
+      "title_zh": "用於金屬-氣體電池的高熵多孔液態電解質：將永久孔隙率與熵工程溶劑化結合",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Harnessing Self‐Regulated Crystallization in Amorphous IrLaOx for Durable Proton Exchange Membrane Water Electrolysis",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76179?af=R",
+      "summary": "Advanced Materials, EarlyView.",
+      "source": "Advanced Materials",
+      "category": "general",
+      "published": "2026-12-18T12:07:30+00:00",
+      "title_zh": "在非晶態 IrLaOx 中利用自調節結晶實現耐用質子交換膜水電解",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Mechanical Stress‐Electrocatalytic Space Dual Decoupling: Breaking the Mutual Containment of Bubble Impact and Electrocatalytic Performance in High‐Current Hydrogen Evolution Reaction",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71986?af=R",
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "source": "Advanced Energy Materials",
+      "category": "general",
+      "published": "2026-12-18T11:04:29+00:00",
+      "title_zh": "機械應力－電催化空間雙重解耦：在高電流析氫反應中打破氣泡衝擊與電催化性能的相互制約",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Water‐Stable and Thermally Robust Medium‐Entropy Halide Perovskite for Sustained High‐Efficient Photocatalytic CO2‐to‐Ethanol Conversion",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71963?af=R",
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "source": "Advanced Energy Materials",
+      "category": "general",
+      "published": "2026-12-18T11:02:55+00:00",
+      "title_zh": "用於持續高效光催化 CO2 轉化為乙醇的水穩定且熱穩定的中熵鹵化物鈣鈦礦",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Site‐Specific Fluorination Enabled Interfacial Stacking Modulation in Hole‐Selective Layers for High‐Performance Inverted Perovskite Solar Cells",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71997?af=R",
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "source": "Advanced Energy Materials",
+      "category": "general",
+      "published": "2026-12-18T10:57:24+00:00",
+      "title_zh": "部位特異性氟化實現高性能反式鈣鈦礦太陽能電池空穴選擇層的界面堆疊調變",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Spatially Coupled Dual‐Site MoS2 Cathodes for Ampere‐Level Alkaline Water Electrolysis via Curved Pickering Interfacial Self‐Assembly",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71989?af=R",
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "source": "Advanced Energy Materials",
+      "category": "general",
+      "published": "2026-12-18T10:53:31+00:00",
+      "title_zh": "透過彎曲的皮克林界面自組裝實現安培級鹼性水電解的空間耦合雙位點 MoS2 陰極",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Substituent Engineering of Cellulose for Efficient, Moisture‐Stable, and Mechanically Durable Flexible Perovskite Solar Cells",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71987?af=R",
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "source": "Advanced Energy Materials",
+      "category": "general",
+      "published": "2026-12-18T10:52:50+00:00",
+      "title_zh": "用於高效、耐濕且機械耐久性柔性鈣鈦礦太陽能電池的纖維素取代基工程",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Polyphosphonate‐Polycaprolactone Copolymers with Enhanced Biodegradation in Seawater",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79859?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:49:51+00:00",
+      "title_zh": "具有海水生物降解性增強的聚磷酸酯-聚己內酯共聚物",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Metastable Hexagonal Ir Based Porous Transport Electrode for Durable and Efficient Oxygen Evolution Reaction in Acidic Media",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71958?af=R",
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "source": "Advanced Energy Materials",
+      "category": "general",
+      "published": "2026-12-18T10:48:22+00:00",
+      "title_zh": "用於酸性介質中持久且高效析氧反應的亞穩態六方銥基多孔傳輸電極",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Entropy‐Engineered Nanoporous Carbons: Balancing Apparent Configurational Disorder for High‐Performance Carbon‐Based Aqueous Ammonium‐Ion Supercapacitors",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80389?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:46:45+00:00",
+      "title_zh": "熵工程化奈米多孔碳：平衡表觀構型無序性，以實現高性能碳基水系銨離子超級電容器",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Multifunctional Additive Enables Molecular‐Fluxing‐Assisted Annealing for High‐Performance Wide‐Bandgap Perovskite and Tandem Solar Cells",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71988?af=R",
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "source": "Advanced Energy Materials",
+      "category": "general",
+      "published": "2026-12-18T10:46:39+00:00",
+      "title_zh": "多功能添加劑實現分子助熔劑輔助退火，用於高效能寬能隙鈣鈦礦和串聯太陽能電池",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Navigating Chemical Space for Redox Comediators: A Data‐Driven Approach towards High‐Rate Lithium‐Sulfur Batteries",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71864?af=R",
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "source": "Advanced Energy Materials",
+      "category": "general",
+      "published": "2026-12-18T10:43:05+00:00",
+      "title_zh": "探索氧化還原輔助劑的化學空間：一種以資料為導向的高速率鋰硫電池方法",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Epitaxial Li4Ti5O12 Synaptic Transistors With Metastable Li Occupation for Dynamic Neuromorphic Computing",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80331?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:40:01+00:00",
+      "title_zh": "具有亞穩態鋰佔位的磊晶 Li4Ti5O12 突觸電晶體，用於動態神經形態運算",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Host‐Guided Molecular Preorganization for Spatially Programmed Interfacial Mechanics",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80395?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:36:51+00:00",
+      "title_zh": "用於空間編程介面力學的主體引導分子預組裝",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Structurally Robust LaNiO3 Perovskite Catalyst for Oxygen Evolution Reaction With Limited Surface Self‐Reconstruction",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80326?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:34:20+00:00",
+      "title_zh": "具有有限表面自重構的結構穩健 LaNiO3 鈣鈦礦催化劑，用於析氧反應",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Single‐Precursor Iodine‐Triggered Vapor Chemistry Enables a Graded Hybrid Interphase for Stable Lithium Metal Batteries",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80363?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:24:47+00:00",
+      "title_zh": "單前驅物碘引發的氣相化學反應可實現穩定的鋰金屬電池分級混合中間相",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Zwitterion‐Mediated Growth of High‐Quality Perovskite Enables 22.1% Efficient Printable Mesoscopic Perovskite Solar Cells",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77280?af=R",
+      "summary": "Small, EarlyView.",
+      "source": "Small",
+      "category": "general",
+      "published": "2026-12-18T10:23:07+00:00",
+      "title_zh": "介於兩性離子的高品質鈣鈦礦生長實現了 22.1% 高效的可印刷介觀鈣鈦礦太陽能電池",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Defect Passivation and Carrier Regulation for High‐Efficiency CsSnI3 Perovskite LEDs via Buried Interface Modification Strategy",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80330?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:20:35+00:00",
+      "title_zh": "透過埋入式介面改質策略實現高效 CsSnI3 鈣鈦礦 LED 的缺陷鈍化與載子調節",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Reversible Exsolution Enables Repeated Regeneration of Nanoparticle‐Decorated Electrodes",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79750?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:20:17+00:00",
+      "title_zh": "可逆析出實現奈米顆粒修飾電極的重複再生",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Building Multinary Nanoparticle Crystals Through Interstitial Nanoparticle Formation",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77255?af=R",
+      "summary": "Small, EarlyView.",
+      "source": "Small",
+      "category": "general",
+      "published": "2026-12-18T10:19:12+00:00",
+      "title_zh": "透過間隙奈米粒子形成來構建多組分奈米粒子晶體",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Reactive Plasma Deposited SnOX Buffer Layer for Perovskite/Silicon Tandem Solar Cells",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80336?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:17:58+00:00",
+      "title_zh": "用於鈣鈦礦/矽串聯太陽能電池的反應性電漿沉積 SnOX 緩衝層",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "In situ Thermochemical Engineering of a Robust F‐Based Gradient Interphase for Dense Energy and Durable Sodium Metal Batteries",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79441?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:13:05+00:00",
+      "title_zh": "用於高能量密度與耐用鈉金屬電池的穩健 F 基梯度中間相的原位熱化學工程",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Dual‐Piezoelectric Electrolyte With Printing‐Induced Polar Phase for Stable Solid State Sodium Metal Batteries",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80311?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:08:22+00:00",
+      "title_zh": "具有印刷誘導極性相的雙壓電電解質，用於穩定的固態鈉金屬電池",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "A Tri‐Band Electrochromic and Mechanically Reconfigurable Smart Window for Visible–Near‐Infrared–Mid‐Infrared Regulation",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80257?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:06:58+00:00",
+      "title_zh": "一種用於可見光–近紅外光–中紅外光調節的三波段電致變色與機械可重組智慧窗",
+      "image": null,
+      "image_checked": true
+    },
+    {
+      "title": "Interfacial Sulfur Films on Conductive Polar Hosts With Strong Interfacial Interactions for Fast‐Kinetics All‐Solid‐State Li‐S Batteries",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80235?af=R",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "source": "Advanced Functional Materials",
+      "category": "general",
+      "published": "2026-12-18T10:03:18+00:00",
+      "title_zh": "具有強界面相互作用的導電極性主體上的界面硫膜，用於快速動力學全固態鋰硫電池",
+      "image": null,
+      "image_checked": true
+    },
     {
       "title": "Organic Semiconductor–Templated 1T‐Rich MoS2 Heterostructures Enable Architected, Robust Interfaces for Micro‐Supercapacitors",
       "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77224?af=R",
@@ -11,7 +374,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T09:41:20+00:00",
-      "title_zh": null,
+      "title_zh": "有機半導體模板化 1T 型富含 MoS2 的異質結構可實現微型超級電容器的結構化、穩健介面",
       "image": null,
       "image_checked": true
     },
@@ -22,7 +385,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T09:32:37+00:00",
-      "title_zh": null,
+      "title_zh": "在反相 CaO/Ni 催化劑上進行溶劑介導的腈化學選擇性氫化",
       "image": null,
       "image_checked": true
     },
@@ -33,7 +396,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T09:09:05+00:00",
-      "title_zh": null,
+      "title_zh": "關於十六烷基三甲基銨溴誘導的一維鱗鐵礦組裝的階層結構",
       "image": null,
       "image_checked": true
     },
@@ -44,7 +407,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T09:04:38+00:00",
-      "title_zh": null,
+      "title_zh": "基於雙光活化交聯劑的長期可儲存量子點光阻劑油墨",
       "image": null,
       "image_checked": true
     },
@@ -55,7 +418,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T08:56:47+00:00",
-      "title_zh": null,
+      "title_zh": "用於高效能 PbTe‐Bi2Te3 基分段式熱電器件的協同 MgB2 合金化與介面鍵合工程",
       "image": null,
       "image_checked": true
     },
@@ -66,7 +429,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T08:53:28+00:00",
-      "title_zh": null,
+      "title_zh": "透過熔鹽驅動的自組裝技術，受控製備三維花瓣狀 VCxN1‐x/Ti2AlCxN1‐x 結構，並實現其高效電磁波吸收",
       "image": null,
       "image_checked": true
     },
@@ -77,7 +440,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T08:44:43+00:00",
-      "title_zh": null,
+      "title_zh": "微凝膠通過狹窄毛細血管的遷移",
       "image": null,
       "image_checked": true
     },
@@ -88,7 +451,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T08:23:38+00:00",
-      "title_zh": null,
+      "title_zh": "基板表面對稱性控制 HfO2‐ZrO2 磊晶薄膜的鐵電性",
       "image": null,
       "image_checked": true
     },
@@ -99,7 +462,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T08:02:30+00:00",
-      "title_zh": null,
+      "title_zh": "透過可逆的鉍銅電沉積實現對稱雙電極動態視窗",
       "image": null,
       "image_checked": true
     },
@@ -110,7 +473,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T07:53:01+00:00",
-      "title_zh": null,
+      "title_zh": "透過高性流電池膜中剛性微孔隙－微相分離協同作用，實現質子與釩離子傳輸的解耦",
       "image": null,
       "image_checked": true
     },
@@ -121,7 +484,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T07:45:09+00:00",
-      "title_zh": null,
+      "title_zh": "離子液體實現的離子梯度電流用於濕度不敏感的壓力感測器",
       "image": null,
       "image_checked": true
     },
@@ -132,7 +495,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T07:15:10+00:00",
-      "title_zh": null,
+      "title_zh": "一種用於選擇性病原體控制的適應性相分離蛋白平台",
       "image": null,
       "image_checked": true
     },
@@ -143,7 +506,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T07:11:51+00:00",
-      "title_zh": null,
+      "title_zh": "透過基於酶的奈米結構方法調節二維奈米機器人的趨化行為",
       "image": null,
       "image_checked": true
     },
@@ -154,7 +517,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-18T06:51:52+00:00",
-      "title_zh": null,
+      "title_zh": "用於均勻且可轉移的表面增強拉曼光譜 (SERS) 的 MoS2/MoO2 相耦合的空間受限時間窗工程",
       "image": null,
       "image_checked": true
     },
@@ -165,7 +528,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-18T05:00:37+00:00",
-      "title_zh": null,
+      "title_zh": "一種具有 EGCG-Ga(III) 配位的自供電液態金屬微針貼片，用於治療受感染的糖尿病傷口",
       "image": null,
       "image_checked": true
     },
@@ -176,7 +539,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:56:45+00:00",
-      "title_zh": null,
+      "title_zh": "一種用於人工智慧驅動電解質發現的任務鏈結架構",
       "image": null,
       "image_checked": true
     },
@@ -187,7 +550,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:47:56+00:00",
-      "title_zh": null,
+      "title_zh": "用於治療和傷口癒合原位監測的智慧縫合平台",
       "image": null,
       "image_checked": true
     },
@@ -198,7 +561,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:46:18+00:00",
-      "title_zh": null,
+      "title_zh": "合成具有巨大介電常數和能量收集能力的局部化邊緣氟化氮化硼",
       "image": null,
       "image_checked": true
     },
@@ -209,7 +572,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:45:03+00:00",
-      "title_zh": null,
+      "title_zh": "矽負極導電網路動態穩定性之材料、結構與失效機制回顧",
       "image": null,
       "image_checked": true
     },
@@ -220,7 +583,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:44:58+00:00",
-      "title_zh": null,
+      "title_zh": "室溫鈉硫電池的動態設計：可逆狀態響應適應與原位程式化調節",
       "image": null,
       "image_checked": true
     },
@@ -231,7 +594,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:40:45+00:00",
-      "title_zh": null,
+      "title_zh": "新興的鹵化鉛骨架",
       "image": null,
       "image_checked": true
     },
@@ -242,7 +605,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:38:47+00:00",
-      "title_zh": null,
+      "title_zh": "抗屈曲可摺疊顯示器薄膜中的大環機械緩衝",
       "image": null,
       "image_checked": true
     },
@@ -253,7 +616,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:37:51+00:00",
-      "title_zh": null,
+      "title_zh": "透過介面強化實現尺寸穩定的碳奈米管纖維肌腱",
       "image": null,
       "image_checked": true
     },
@@ -264,7 +627,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:37:48+00:00",
-      "title_zh": null,
+      "title_zh": "在兩性離子水凝膠中分離離子導電性和韌性，以用於耐用的柔性快離子電池",
       "image": null,
       "image_checked": true
     },
@@ -275,7 +638,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:17:45+00:00",
-      "title_zh": null,
+      "title_zh": "抗 CD3 微孔退火顆粒水凝膠保護幹細胞衍生的 β 細胞免受自體反應性 T 細胞的攻擊",
       "image": null,
       "image_checked": true
     },
@@ -286,7 +649,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:15:08+00:00",
-      "title_zh": null,
+      "title_zh": "用於介入治療的具備影像導引轉向功能的聲學微導引線",
       "image": null,
       "image_checked": true
     },
@@ -297,7 +660,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:14:17+00:00",
-      "title_zh": null,
+      "title_zh": "用於直接空氣捕集和潛在二氧化碳轉化的耐濕性帶電吸附劑",
       "image": null,
       "image_checked": true
     },
@@ -308,7 +671,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-18T04:11:23+00:00",
-      "title_zh": null,
+      "title_zh": "粗乙烯的電催化純化實現光降解聚乙烯的直接合成",
       "image": null,
       "image_checked": true
     },
@@ -319,7 +682,7 @@
       "source": "Nature Materials",
       "category": "general",
       "published": "2026-12-18T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "內文列印",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02845-7/MediaObjects/41563_2026_2845_Fig1_HTML.png",
       "image_checked": true
     },
@@ -330,7 +693,7 @@
       "source": "Nature Materials",
       "category": "general",
       "published": "2026-12-18T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "材料中的超強光物質耦合",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02811-3/MediaObjects/41563_2026_2811_Fig1_HTML.png",
       "image_checked": true
     },
@@ -341,7 +704,7 @@
       "source": "Nature Materials",
       "category": "general",
       "published": "2026-12-18T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "使用非厄米 MXene 光電生物感測器靈敏檢測外泌體",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02833-x/MediaObjects/41563_2026_2833_Fig1_HTML.png",
       "image_checked": true
     },
@@ -352,7 +715,7 @@
       "source": "Nature Materials",
       "category": "general",
       "published": "2026-12-18T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "侷限於塊狀導電 SnTe(111) 薄膜邊緣的超電流",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02824-y/MediaObjects/41563_2026_2824_Fig1_HTML.png",
       "image_checked": true
     },
@@ -363,7 +726,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-17T18:35:19+00:00",
-      "title_zh": null,
+      "title_zh": "體相至介面電荷管理實現高效能有機光陰極用於光電化學硝酸鹽轉氨",
       "image": null,
       "image_checked": true
     },
@@ -374,7 +737,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T15:11:48+00:00",
-      "title_zh": null,
+      "title_zh": "受限合成的亞奈米銥叢集演化為用於低銥 PEM 水電解的 Ir‐IrOx 網路",
       "image": null,
       "image_checked": true
     },
@@ -385,7 +748,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T15:07:36+00:00",
-      "title_zh": null,
+      "title_zh": "拓撲變換機械超材料",
       "image": null,
       "image_checked": true
     },
@@ -396,7 +759,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T15:06:35+00:00",
-      "title_zh": null,
+      "title_zh": "調節碳奈米管 π 電子密度以引導 CO2 電還原中的 C-C 偶聯",
       "image": null,
       "image_checked": true
     },
@@ -407,7 +770,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T15:03:55+00:00",
-      "title_zh": null,
+      "title_zh": "由不完全反應衍生之窄能隙 CaBi2Nb2O9 基材料的巨大壓電光催化活性",
       "image": null,
       "image_checked": true
     },
@@ -418,7 +781,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-17T10:57:10+00:00",
-      "title_zh": null,
+      "title_zh": "靶向 PKM2 的醣胜肽奈米組裝體破壞代謝－轉錄串擾，以恢復氧化磷酸化並克服神經膠母細胞瘤的化療抗藥性",
       "image": null,
       "image_checked": true
     },
@@ -429,7 +792,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-17T10:51:58+00:00",
-      "title_zh": null,
+      "title_zh": "透過應變工程在具有低功耗切換的 Hf0.5Zr0.5O2 薄膜中實現高純度鐵電正交晶相",
       "image": null,
       "image_checked": true
     },
@@ -440,7 +803,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T09:02:18+00:00",
-      "title_zh": null,
+      "title_zh": "用於高通量外泌體分離與富集的超大規模平行奈米孔電泳泵",
       "image": null,
       "image_checked": true
     },
@@ -451,7 +814,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T08:54:48+00:00",
-      "title_zh": null,
+      "title_zh": "S‐空位與蕭特基效應協同作用用於類風濕性關節炎的近紅外光活化三功能療法",
       "image": null,
       "image_checked": true
     },
@@ -462,7 +825,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T08:51:57+00:00",
-      "title_zh": null,
+      "title_zh": "使用載有土壤桿菌的黏性凝膠貼片進行無滲透植物分子農業",
       "image": null,
       "image_checked": true
     },
@@ -473,7 +836,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T08:48:43+00:00",
-      "title_zh": null,
+      "title_zh": "用於永續生物分離的工程化蜘蛛絲非織布膜",
       "image": null,
       "image_checked": true
     },
@@ -484,7 +847,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T08:48:22+00:00",
-      "title_zh": null,
+      "title_zh": "透過氧化還原活性陽離子交換，最佳化金屬有機骨架 (MOF) 的能帶結構與載子動力學，以實現太陽能轉化為熱能／電能",
       "image": null,
       "image_checked": true
     },
@@ -495,7 +858,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T08:48:16+00:00",
-      "title_zh": null,
+      "title_zh": "雙模式雙極小眼：從單元器件到仿生複眼，再到機器人紫外線電弧檢測",
       "image": null,
       "image_checked": true
     },
@@ -506,7 +869,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T08:43:15+00:00",
-      "title_zh": null,
+      "title_zh": "溶劑調節的蛋白質－多酚相互作用實現自修復和可轉印生物黏合劑薄膜，用於生物電子介面",
       "image": null,
       "image_checked": true
     },
@@ -517,7 +880,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T08:41:36+00:00",
-      "title_zh": null,
+      "title_zh": "疏水性賦形劑調節奈米載體內部液晶相結構，以調整共封裝親水性和疏水性有效載荷的釋放速率",
       "image": null,
       "image_checked": true
     },
@@ -528,7 +891,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T08:39:14+00:00",
-      "title_zh": null,
+      "title_zh": "透過光催化生產太陽能肥料：一種實現分散式和資源節約型固氮的躍進式策略",
       "image": null,
       "image_checked": true
     },
@@ -539,7 +902,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T08:36:37+00:00",
-      "title_zh": null,
+      "title_zh": "零磁場確定性全光寫入與亞微米斯格明子氣泡的消滅",
       "image": null,
       "image_checked": true
     },
@@ -550,7 +913,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T08:31:39+00:00",
-      "title_zh": null,
+      "title_zh": "Fe5GeTe2 磁相變中的多模自旋動力學",
       "image": null,
       "image_checked": true
     },
@@ -561,7 +924,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T08:31:36+00:00",
-      "title_zh": null,
+      "title_zh": "具有高度離域陰離子基團的離子溶劑化膜，用於高效能低鹼性水電解",
       "image": null,
       "image_checked": true
     },
@@ -572,7 +935,7 @@
       "source": "Advanced Energy Materials",
       "category": "general",
       "published": "2026-12-17T08:28:22+00:00",
-      "title_zh": null,
+      "title_zh": "單一雜原子取代可調節基於喹喔啉的非富勒烯受體的非對稱性，以實現 20.3% 效率的二元有機太陽能電池",
       "image": null,
       "image_checked": true
     },
@@ -583,7 +946,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-17T08:27:16+00:00",
-      "title_zh": null,
+      "title_zh": "表面氟化抑制 Ta3N5/Pt 上的氫溢出，以增強光催化析氫",
       "image": null,
       "image_checked": true
     },
@@ -594,7 +957,7 @@
       "source": "Advanced Energy Materials",
       "category": "general",
       "published": "2026-12-17T08:24:36+00:00",
-      "title_zh": null,
+      "title_zh": "機器學習合理化功率分配實現串聯式多級熱電冷卻器溫差與效率的協調提升",
       "image": null,
       "image_checked": true
     },
@@ -605,7 +968,7 @@
       "source": "Advanced Energy Materials",
       "category": "general",
       "published": "2026-12-17T08:23:06+00:00",
-      "title_zh": null,
+      "title_zh": "用於耐用陰離子交換膜水電解的軸向配體配位釕單原子",
       "image": null,
       "image_checked": true
     },
@@ -616,7 +979,7 @@
       "source": "Advanced Energy Materials",
       "category": "general",
       "published": "2026-12-17T08:20:57+00:00",
-      "title_zh": null,
+      "title_zh": "為氫介導的硝酸鹽電合成氨設計富電子羥基介面",
       "image": null,
       "image_checked": true
     },
@@ -627,7 +990,7 @@
       "source": "Advanced Energy Materials",
       "category": "general",
       "published": "2026-12-17T08:19:30+00:00",
-      "title_zh": null,
+      "title_zh": "雙氧化還原金屬有機骨架 (MOF) 中的雙向電子繼電器，用於協同氧氧化還原切換",
       "image": null,
       "image_checked": true
     },
@@ -638,7 +1001,7 @@
       "source": "Advanced Energy Materials",
       "category": "general",
       "published": "2026-12-17T08:17:09+00:00",
-      "title_zh": null,
+      "title_zh": "用於調節負極界面化學以實現穩定鋰金屬電池的非平面離子添加劑",
       "image": null,
       "image_checked": true
     },
@@ -649,7 +1012,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-17T08:00:30+00:00",
-      "title_zh": null,
+      "title_zh": "應變彈性多孔導電奈米複合材料的雷射誘導合成與圖案化",
       "image": null,
       "image_checked": true
     },
@@ -660,7 +1023,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-17T07:57:53+00:00",
-      "title_zh": null,
+      "title_zh": "針對高效有機太陽能電池的多功能溶劑添加劑整合設計",
       "image": null,
       "image_checked": true
     },
@@ -671,7 +1034,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-17T07:43:36+00:00",
-      "title_zh": null,
+      "title_zh": "從電池中的二維材料到用於活性物質穩定的軟凝膠電極設計",
       "image": null,
       "image_checked": true
     },
@@ -682,7 +1045,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-17T07:33:14+00:00",
-      "title_zh": null,
+      "title_zh": "從被動框架到介面整合：用於鋰離子電池高電壓 LiCoO2 正極的兩親性黏合劑",
       "image": null,
       "image_checked": true
     },
@@ -693,7 +1056,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-17T07:28:23+00:00",
-      "title_zh": null,
+      "title_zh": "石墨烯-聯苯烯混合奈米帶。一類新型非苯類碳奈米材料",
       "image": null,
       "image_checked": true
     },
@@ -704,7 +1067,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-17T07:22:43+00:00",
-      "title_zh": null,
+      "title_zh": "闡明並減緩受應變單層二硒化鎢的環境退化，以實現穩定的量子發射",
       "image": null,
       "image_checked": true
     },
@@ -715,7 +1078,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-17T07:19:09+00:00",
-      "title_zh": null,
+      "title_zh": "基於生物學原理的活體閉塞設計提供了一個可靠的青光眼小鼠實驗模型",
       "image": null,
       "image_checked": true
     },
@@ -726,7 +1089,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-17T07:18:39+00:00",
-      "title_zh": null,
+      "title_zh": "協同作用的無析氫電解質實現穩定的水性鋅金屬電池",
       "image": null,
       "image_checked": true
     },
@@ -737,7 +1100,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-17T07:17:15+00:00",
-      "title_zh": null,
+      "title_zh": "局部化雙晶界缺陷工程透過抑制 Jahn–Teller 晶格不穩定性來穩定錳層狀氧化物中的氧氧化還原反應",
       "image": null,
       "image_checked": true
     },
@@ -748,7 +1111,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-17T06:50:37+00:00",
-      "title_zh": null,
+      "title_zh": "用於全固態電池穩定高電壓運作的聚合物改性 Li6PS5Cl 固態電解質",
       "image": null,
       "image_checked": true
     },
@@ -759,7 +1122,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-17T06:48:34+00:00",
-      "title_zh": null,
+      "title_zh": "埋入式介面多點協調實現高效且穩定的鈣鈦礦太陽能電池與模組",
       "image": null,
       "image_checked": true
     },
@@ -770,7 +1133,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-17T06:29:26+00:00",
-      "title_zh": null,
+      "title_zh": "鋰離子摻雜誘導的各向異性晶格畸變穩定化（311）晶面，用於高性​​能 Na4Fe3(PO4)2P2O7 正極",
       "image": null,
       "image_checked": true
     },
@@ -781,7 +1144,7 @@
       "source": "Nature Materials",
       "category": "general",
       "published": "2026-12-17T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "擴展聚合物光催化劑",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02844-8/MediaObjects/41563_2026_2844_Figa_HTML.png",
       "image_checked": true
     },
@@ -792,7 +1155,7 @@
       "source": "Nature Materials",
       "category": "general",
       "published": "2026-12-17T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "適用於應變係數接近零的可伸縮金屬電子元件的真空加工有機水凝膠",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02828-8/MediaObjects/41563_2026_2828_Fig1_HTML.png",
       "image_checked": true
     },
@@ -803,7 +1166,7 @@
       "source": "Nature Nanotechnology",
       "category": "general",
       "published": "2026-12-17T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "構建具有離子聚合物結合位點的高效電極，以實現穩定的水電解",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41565-026-02343-6/MediaObjects/41565_2026_2343_Fig1_HTML.png",
       "image_checked": true
     },
@@ -814,7 +1177,7 @@
       "source": "Nature Nanotechnology",
       "category": "general",
       "published": "2026-12-17T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "用於多重感測、控釋和邊緣運算的分子印跡奈米孔",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41565-026-02363-2/MediaObjects/41565_2026_2363_Fig1_HTML.png",
       "image_checked": true
     },
@@ -825,7 +1188,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-16T20:46:50+00:00",
-      "title_zh": null,
+      "title_zh": "使用弧形軌道滾動式摩擦奈米發電機進行寬頻波能收集，以實現自供電海洋感測",
       "image": null,
       "image_checked": true
     },
@@ -836,7 +1199,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-16T20:41:09+00:00",
-      "title_zh": null,
+      "title_zh": "用於寬頻微波吸收和耐海水腐蝕的 LDH 衍生核心–雙殼奈米球：自組介面和自補償",
       "image": null,
       "image_checked": true
     },
@@ -847,7 +1210,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-16T20:35:41+00:00",
-      "title_zh": null,
+      "title_zh": "基於五元 PdPSe‐MoS2 異質結構的光學可切換邏輯閘",
       "image": null,
       "image_checked": true
     },
@@ -858,7 +1221,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-16T13:58:31+00:00",
-      "title_zh": null,
+      "title_zh": "透過電致發光電荷微型感測器與雙神經網路架構實現動態電荷分佈的超解析度成像",
       "image": null,
       "image_checked": true
     },
@@ -869,7 +1232,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-16T13:56:10+00:00",
-      "title_zh": null,
+      "title_zh": "水凝膠透過介電極化回收環境電磁能",
       "image": null,
       "image_checked": true
     },
@@ -880,7 +1243,7 @@
       "source": "InfoMat",
       "category": "general",
       "published": "2026-12-16T13:06:11+00:00",
-      "title_zh": null,
+      "title_zh": "針對軌域進行調控並受介面限制的氧化釩，用於提高水性電池中低溫 Zn2+ 儲存穩定性",
       "image": null,
       "image_checked": true
     },
@@ -891,7 +1254,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-16T12:09:47+00:00",
-      "title_zh": null,
+      "title_zh": "具有環境回饋的奔跑與翻滾粒子旋轉活晶體",
       "image": null,
       "image_checked": true
     },
@@ -902,7 +1265,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-16T11:46:08+00:00",
-      "title_zh": null,
+      "title_zh": "將生理運輸系統納入器官模型：一種「成型－發酵－編織」策略",
       "image": null,
       "image_checked": true
     },
@@ -913,7 +1276,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-16T11:38:23+00:00",
-      "title_zh": null,
+      "title_zh": "透過多陽離子調節缺陷化學實現的質子陶瓷電池適應性空氣電極",
       "image": null,
       "image_checked": true
     },
@@ -924,7 +1287,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-16T11:35:03+00:00",
-      "title_zh": null,
+      "title_zh": "疏水改性水凝膠透過熵驅動力加速蒸發",
       "image": null,
       "image_checked": true
     },
@@ -935,7 +1298,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-16T11:33:25+00:00",
-      "title_zh": null,
+      "title_zh": "複合電紡技術可製備色彩可調的伸縮性 ACEL 纖維，並在多模態視覺感測中減輕亮度與伸縮性之間的權衡",
       "image": null,
       "image_checked": true
     },
@@ -946,7 +1309,7 @@
       "source": "Advanced Materials",
       "category": "general",
       "published": "2026-12-16T11:31:41+00:00",
-      "title_zh": null,
+      "title_zh": "脂質體剛性實現局部機械佐劑作用，從而實現安全的癌症疫苗接種",
       "image": null,
       "image_checked": true
     },
@@ -957,7 +1320,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-16T11:11:48+00:00",
-      "title_zh": null,
+      "title_zh": "機械可重組的向列型負泊松比液晶彈性體",
       "image": null,
       "image_checked": true
     },
@@ -968,7 +1331,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-16T11:11:30+00:00",
-      "title_zh": null,
+      "title_zh": "用於高效鈣鈦礦和有機太陽能電池的硫代烷基化三苯胺／咔唑自組裝空穴選擇層",
       "image": null,
       "image_checked": true
     },
@@ -979,7 +1342,7 @@
       "source": "Advanced Functional Materials",
       "category": "general",
       "published": "2026-12-16T11:03:35+00:00",
-      "title_zh": null,
+      "title_zh": "在窄發射頻寬的沸石限域鹵化鉛量子點中進行水介導的鹵化物選擇性偶合",
       "image": null,
       "image_checked": true
     },
@@ -990,7 +1353,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-16T10:36:31+00:00",
-      "title_zh": null,
+      "title_zh": "摻雜工程驅動的壓電催化放大和溶酶體破裂引發的雙相焦亡協同重塑免疫抑制性腫瘤微環境",
       "image": null,
       "image_checked": true
     },
@@ -1001,7 +1364,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-16T09:36:55+00:00",
-      "title_zh": null,
+      "title_zh": "針對骨骼肌骨串擾的生物材料策略，用於骨骼肌少症的雙組織再生",
       "image": null,
       "image_checked": true
     },
@@ -1012,7 +1375,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-16T09:18:15+00:00",
-      "title_zh": null,
+      "title_zh": "氟原子探針對層狀混合鈣鈦礦鐵電極化取向的影響",
       "image": null,
       "image_checked": true
     },
@@ -1023,7 +1386,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-16T09:06:38+00:00",
-      "title_zh": null,
+      "title_zh": "Nb3Cl8/石墨烯范德瓦爾斯異質結構中層數奇偶性相關的介面耦合",
       "image": null,
       "image_checked": true
     },
@@ -1089,7 +1452,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-16T06:20:08+00:00",
-      "title_zh": null,
+      "title_zh": "水分子氫鍵網絡的分子羥基壁調節，以實現穩定的金屬鋅負極",
       "image": null,
       "image_checked": true
     },
@@ -1122,7 +1485,7 @@
       "source": "Nature Materials",
       "category": "general",
       "published": "2026-12-16T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "列印出一個能適應各種溫度的彈性網路",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02837-7/MediaObjects/41563_2026_2837_Fig1_HTML.png",
       "image_checked": true
     },
@@ -1133,7 +1496,7 @@
       "source": "Nature Materials",
       "category": "general",
       "published": "2026-12-16T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "具有酶促功能化作用的細胞膜包覆脂質奈米顆粒，用於治療急性呼吸窘迫症候群",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02832-y/MediaObjects/41563_2026_2832_Fig1_HTML.png",
       "image_checked": true
     },
@@ -1144,7 +1507,7 @@
       "source": "Nature Materials",
       "category": "general",
       "published": "2026-12-16T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "電子親和力差值分佈作為超導性的組織原則，以及 PtPb<sub>3</sub>Bi 的發現",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41563-026-02819-9/MediaObjects/41563_2026_2819_Fig1_HTML.png",
       "image_checked": true
     },
@@ -1155,8 +1518,8 @@
       "source": "Journal of Coatings Technology and Research",
       "category": "coating",
       "published": "2026-12-16T00:00:00+00:00",
-      "title_zh": null,
-      "image": null,
+      "title_zh": "基於 ZnO 奈米棒的超疏水耐磨塗層的製備及其協同抗腐蝕與防污性能",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs11998-026-01406-6/MediaObjects/11998_2026_1406_Fig1_HTML.png",
       "image_checked": true
     },
     {
@@ -1166,8 +1529,8 @@
       "source": "Science China Materials",
       "category": "general",
       "published": "2026-12-16T00:00:00+00:00",
-      "title_zh": null,
-      "image": null,
+      "title_zh": "在 7-eV 超大能隙半導體中實現電導率",
+      "image": "https://media.springernature.com/full/springer-static/cover-hires/journal/40843",
       "image_checked": true
     },
     {
@@ -1177,7 +1540,7 @@
       "source": "Science China Materials",
       "category": "general",
       "published": "2026-12-16T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "偶極性硝酮鍵結共價有機骨架的新視野",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs40843-026-4656-3/MediaObjects/40843_2026_4656_Fig1_HTML.jpg",
       "image_checked": true
     },
@@ -1188,7 +1551,7 @@
       "source": "Science China Materials",
       "category": "general",
       "published": "2026-12-16T00:00:00+00:00",
-      "title_zh": null,
+      "title_zh": "MXene/rGO 泡沫的電場定向組裝，用於薄型輕量化電磁干擾屏蔽",
       "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs40843-026-4631-7/MediaObjects/40843_2026_4631_Fig1_HTML.jpg",
       "image_checked": true
     },
@@ -1199,7 +1562,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-15T21:23:44+00:00",
-      "title_zh": null,
+      "title_zh": "問題資訊",
       "image": null,
       "image_checked": true
     },
@@ -1210,7 +1573,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-15T21:23:44+00:00",
-      "title_zh": null,
+      "title_zh": "「用於高空間精度 2D 複合溫度–壓力感測的絲複合電子紡織感測器」更正",
       "image": null,
       "image_checked": true
     },
@@ -1221,7 +1584,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-15T21:23:44+00:00",
-      "title_zh": null,
+      "title_zh": "透過 3D 微結構解析分析，揭示以 PTFE 為基礎的乾式處理電極在硫化物全固態電池中的結構優勢（Small 70/2026）",
       "image": null,
       "image_checked": true
     },
@@ -1232,7 +1595,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-15T21:23:44+00:00",
-      "title_zh": null,
+      "title_zh": "實現疏水性／親水性黏合的兩親性聚 (對苯硫醚)－聚 (乙烯兒茶酚)嵌段共聚物 (Small 70/2026)",
       "image": null,
       "image_checked": true
     },
@@ -1243,7 +1606,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-15T21:23:44+00:00",
-      "title_zh": null,
+      "title_zh": "用於混合式鋰離子電容器的 MLi2Ti6O14（M = 2Na、Sr、Ba、Pb）鈦酸鹽陽極（Small 70/2026）",
       "image": null,
       "image_checked": true
     },
@@ -1254,7 +1617,7 @@
       "source": "Small",
       "category": "general",
       "published": "2026-12-15T21:23:44+00:00",
-      "title_zh": null,
+      "title_zh": "石墨烯載 Pt-Au 奈米叢集上缺陷強化低溫 CO 氧化（Small 70/2026）",
       "image": null,
       "image_checked": true
     },
@@ -2799,72 +3162,6 @@
       "image_checked": true
     },
     {
-      "title": "Ultrathin Sulfonated COF/Graphene Heterointerfaces Direct Confined Zn (002) Deposition for Ultra‐Stable Dendrite‐Free Zinc Metal Anodes",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80064?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-12-12T07:59:47+00:00",
-      "title_zh": "超薄磺酸化 COF/石墨烯異質界面直接限制 Zn (002) 沉積，用於超穩定無枝晶鋅金屬負極",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Construction of a 3D Percolating Interfacial Network Enabling All‐Polymer Composites with Superior High‐Temperature Energy Storage Performance",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80238?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-12-12T07:55:01+00:00",
-      "title_zh": "構建 3D 滲流介面網路，使全聚合物複合材料具備卓越的高溫儲能性能",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Geometric Design of Self‐Floating Platforms for Light Redistribution and Oxygen Availability in Photocatalysis",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79798?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-12-12T07:52:30+00:00",
-      "title_zh": "用於光催化中光線再分配與氧氣供應的自浮式平台幾何設計",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "A Two‐Stage Graphene Oxide Composite Membrane System for Recycling Lithium From Spent Lithium Iron Phosphate",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79729?af=R",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "source": "Advanced Functional Materials",
-      "category": "general",
-      "published": "2026-12-12T07:47:20+00:00",
-      "title_zh": "一種用於從廢鋰鐵磷酸鹽中回收鋰的兩階段石墨烯氧化物複合膜系統",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Crystal‐Facet‐Induced Spin Rearrangement Facilitating Bidirectional Catalysis of Polysulfides in Lithium‐Sulfur Batteries",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71950?af=R",
-      "summary": "Advanced Energy Materials, EarlyView.",
-      "source": "Advanced Energy Materials",
-      "category": "general",
-      "published": "2026-12-12T05:02:34+00:00",
-      "title_zh": "晶面誘導的自旋重排促進鋰硫電池中多硫化物的雙向催化",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Deciphering the Site‐Specific Roles of Dual Additives in Hydrogen‐Bonding Assembly and Aggregation Retardation for 20.19% Organic Solar Cells",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71945?af=R",
-      "summary": "Advanced Energy Materials, EarlyView.",
-      "source": "Advanced Energy Materials",
-      "category": "general",
-      "published": "2026-12-12T05:01:20+00:00",
-      "title_zh": "解讀雙重添加劑在 20.19% 有機太陽能電池的氫鍵組裝與聚集延遲中的位置特異性作用",
-      "image": null,
-      "image_checked": true
-    },
-    {
       "title": "Conventional Sintering for Unconventional Performance: Robust Amorphous Carbon/Diamond Composites",
       "link": "https://www.sciencedirect.com/science/article/pii/S1369702126003603?dgcid=rss_sd_all",
       "summary": "Publication date: November 2026Source: Materials Today, Volume 100, Part AAuthor(s): Zitai Liang, Song Zhao, Penghui Li, Weiyao Zhang, Yefei Zhou, Bing Liu, Ke Tong, Baozhong Li, Mengdong Ma, Shuai Chen, Yingju Wu,…",
@@ -4104,303 +4401,6 @@
       "category": "general",
       "published": null,
       "title_zh": "生物陶瓷中的人工智慧：數據驅動材料設計、發現和翻譯的視角",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Soft magnetoelastic transduction: the cutting-edge frontier in energy harvesting and self-powered sensing",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0079642526002033?dgcid=rss_sd_all",
-      "summary": "Publication date: March 2027Source: Progress in Materials Science, Volume 165, Part CAuthor(s): Hyunseung Kim, Taeuk Eom, Yebin Lee, Farid Manshaii, Minjeong Ha, Jun Chen, Chang Kyu Jeong",
-      "source": "Progress in Materials Science",
-      "category": "general",
-      "published": null,
-      "title_zh": "軟磁彈性傳導：能量收集和自供電傳感的尖端前沿",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "A comprehensive review on the physical mechanisms, influencing factors and recent advances of tension-compression asymmetry: from traditional metals to high-temperature structural materials",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0079642526002148?dgcid=rss_sd_all",
-      "summary": "Publication date: March 2027Source: Progress in Materials Science, Volume 165, Part CAuthor(s): Hao Wu, Xiping Guo",
-      "source": "Progress in Materials Science",
-      "category": "general",
-      "published": null,
-      "title_zh": "綜合回顧從傳統金屬到高溫結構材料的拉壓不對稱的物理機制、影響因素和最新發展",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Electrochemical corrosion behavior of magnesium anodes",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0079642526001970?dgcid=rss_sd_all",
-      "summary": "Publication date: March 2027Source: Progress in Materials Science, Volume 165, Part CAuthor(s): Haiyu Dong, Xiaotong Zhao, Qian Wang, Ying Li, Xiangyu Zhong, Kazuaki Kisu, Linjiang Chai, Toyoto Sato, Weijiang Xue,…",
-      "source": "Progress in Materials Science",
-      "category": "general",
-      "published": null,
-      "title_zh": "鎂陽極的電化學腐蝕行為",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Originating from nature: a review of the design, fabrication, and applications of cantilever bio-inspired sensors",
-      "link": "https://www.sciencedirect.com/science/article/pii/S007964252600215X?dgcid=rss_sd_all",
-      "summary": "Publication date: March 2027Source: Progress in Materials Science, Volume 165, Part CAuthor(s): Zhirui Zhang, Zhaoran Li, Yuhao Li, Xinwei Liu, Yuechun Ding, Zhixin Liu, Qun Wang, Kejin Zheng, Zhouheng Wang, Ningxi…",
-      "source": "Progress in Materials Science",
-      "category": "general",
-      "published": null,
-      "title_zh": "源自大自然：懸臂式生物感應器的設計、製造和應用回顧",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Synthesis, mechanical properties and hardness-toughness synergy of micro/nanostructured superhard materials",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0079642526002082?dgcid=rss_sd_all",
-      "summary": "Publication date: March 2027Source: Progress in Materials Science, Volume 165, Part CAuthor(s): Bo Yang, Bingbing Yang, Yingju Wu, Ziwei Tao, Yang Su, Yujia Wang, Ke Tong, Bing Liu, Baozhong Li, Shuchang Li, Songyan…",
-      "source": "Progress in Materials Science",
-      "category": "general",
-      "published": null,
-      "title_zh": "微/納米結構超硬材料的合成、機械性能和硬韌性協同作用",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Deep eutectic solvent–assisted biorefineries: Mechanistic biomass deconstruction, hierarchical materials assembly, and AI-driven process feasibility",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0079642526002112?dgcid=rss_sd_all",
-      "summary": "Publication date: March 2027Source: Progress in Materials Science, Volume 165, Part CAuthor(s): Karthik Ananth Mani, Lokesh Kumar, Mariangeles Salas, Maria E. Gonzalez, Rakshit Kumar, Nelson Barrios, Sachin Agate,…",
-      "source": "Progress in Materials Science",
-      "category": "general",
-      "published": null,
-      "title_zh": "深層共晶溶劑輔助生物精煉廠：機械生物質解構、分層材料組裝和AI驅動的過程可行性",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "From embrittlement to enhancement: pathway toward using hydrogen as a beneficial interstitial solute element in austenitic steels",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0079642526002124?dgcid=rss_sd_all",
-      "summary": "Publication date: March 2027Source: Progress in Materials Science, Volume 165, Part CAuthor(s): Vahid Javaheri, Mahsa Barati Mahyari, Mohammad Moallemi, Pentti Karjalainen, Lisa Claeys, Liese Vandewalle, Rebecca…",
-      "source": "Progress in Materials Science",
-      "category": "general",
-      "published": null,
-      "title_zh": "從脆化到強化：使用氫作為奧氏體鋼中有益的間隙溶質元素的途徑",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "From framework chemistry to device performance: UiO-66-NH<sub>2</sub> as a multifunctional platform for energy storage and sensing",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0079642526001994?dgcid=rss_sd_all",
-      "summary": "Publication date: March 2027Source: Progress in Materials Science, Volume 165, Part CAuthor(s): Tholkappiyan Ramachandran, Ramesh Kumar Raji, Karthishwaran Kandhan, Ganesan Subramanian, Fathalla Hamed",
-      "source": "Progress in Materials Science",
-      "category": "general",
-      "published": null,
-      "title_zh": "從框架化學到設備性能： UiO-66-NH<sub> 2</sub>作為能量儲存和傳感的多功能平臺",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Polarization-selective photodetection in 2D materials and van der Waals heterostructures: mechanisms, devices engineering and applications",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004268?dgcid=rss_sd_all",
-      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Mizna Naseem, Muhammad Tahir, Hui Tang, Fazal Ul Nisa, Esha Maqbool, Waheed Ahmad, Dan Lu, Yixin Wang, Maria Ahmed, Wenlong Cai, Wenwu Wang,…",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "二維材料與范德瓦爾斯異質結構中的偏振選擇性光檢測：機制、器件工程與應用",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Exploring the electro-chemo-mechanical behavior of NMC cathodes for Li-ion batteries by atomistic modeling",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004438?dgcid=rss_sd_all",
-      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Xiaomei He, Qinsheng He, Yuanpeng Liu, Jin Xie, Tiejun Wang, Rong Xu",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "透過原子級建模探索鋰離子電池 NMC 正極的電化學力學行為",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Bright solid-state emissive materials enabled by glass formation",
-      "link": "https://www.sciencedirect.com/science/article/pii/S136970212600444X?dgcid=rss_sd_all",
-      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Changyong Cai, Miaomiao Gao, Yunfei Zhang, Fenfang Li, Shiguo Zhang, Zhijian Tan, Shengyi Dong",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "透過玻璃成形實現的高亮度固態發光材料",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Trapped oxide phase transformation strengthens impact-induced metallic interfaces",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004244?dgcid=rss_sd_all",
-      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Qi Tang, Yuan Yao, Yuji Ichikawa, Mostafa Hassani",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "封閉氧化物相變強化衝擊誘導的金屬界面",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Mechanism guided design of electrocatalysts for upcycling of polyester plastic waste into multifarious chemicals",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004451?dgcid=rss_sd_all",
-      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Kailin Li, Yan Ai, Runjing Xu, Linjie Zhao, Yanzhi Wang, Ziyang Guo, Jiadong Zhou",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "針對將聚酯塑膠廢棄物升級再造成多種化學物質的電催化劑，採用機制導向的設計方法",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Bioorthogonal chemistry in nanomedicine for precise tumor targeting, <em>in situ</em> assembly and intelligent activation",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004414?dgcid=rss_sd_all",
-      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Qianhui Jin, Haiyu Zhao, Junyu Zhang, Jin Sun, Zhonggui He, Bingjun Sun, Yixin Sun",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "奈米醫學中的生物正交化學，用於精準靶向腫瘤、<em>原位</em>組裝和智慧活化",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Autonomous probe microscopy with robust bag-of-features multi-objective Bayesian optimization: Pareto-front mapping of nanoscale structure–property trade-offs",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004232?dgcid=rss_sd_all",
-      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Kamyar Barakati, Haochen Zhu, C. Charlotte Buchanan, Dustin A Gilbert, Philip Rack, Sergei V. Kalinin",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "具有穩健的特徵集多目標貝氏最佳化的自主探針顯微鏡：奈米級結構－性質權衡的帕雷托前沿對應",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "A review: 10th anniversary of carbyne nanocrystal synthesis",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004256?dgcid=rss_sd_all",
-      "summary": "Publication date: January 2027Source: Materials Today, Volume 102Author(s): Guowei Yang",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "綜述：碳炔奈米晶體合成 10 週年",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Self-assembled DNA nanomaterials for advanced therapies",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126004177?dgcid=rss_sd_all",
-      "summary": "Publication date: December 2026Source: Materials Today, Volume 101Author(s): Zhimei He, Bing Liu, Zixiao Yang, Lei Gao, Qifeng Zhu, Lei Wang, Yao Ma, Jie Chao",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "用於先進療法的自組裝 DNA 奈米材料",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Innovative metallic and metal-composite materials for the first wall of thermonuclear reactors: perspectives and critical overview",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126003901?dgcid=rss_sd_all",
-      "summary": "Publication date: December 2026Source: Materials Today, Volume 101Author(s): Igor Levchenko, Claudia Riccardi, Hector Eduardo Roman, Oleg Baranov, Uros Cvelbar, Shuyan Xu, Michael Keidar, Katia Alexander",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "用於熱核反應爐第一壁的創新金屬和金屬複合材料：展望與關鍵綜述",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Ultrafast extreme ultraviolet photonics: from emission to manipulation",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126003913?dgcid=rss_sd_all",
-      "summary": "Publication date: December 2026Source: Materials Today, Volume 101Author(s): Vida Nooshnab, Arash Ahmadivand",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "超快極紫外線光子學：從發射到操縱",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "MAX phases – Past, present, and future: From traditional ternary compounds to advanced chemical ordering in multinary compounds",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1369702126003743?dgcid=rss_sd_all",
-      "summary": "Publication date: December 2026Source: Materials Today, Volume 101Author(s): Martin Dahlqvist, Johanna Rosen",
-      "source": "Materials Today",
-      "category": "general",
-      "published": null,
-      "title_zh": "MAX 相 – 過去、現在與未來：從傳統三元化合物到多元化合物中的先進化學有序性",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Corrigendum to “Evaluation of Micro-Mechanical Behavior for low Carbon-Containing Alumina Refractory assisted by Interpretable Machine Learning: Toward Development of Digital Materials” [Acta Materialia 314 (2026) 122331]",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1359645426010694?dgcid=rss_sd_all",
-      "summary": "Publication date: 15 January 2027Source: Acta Materialia, Volume 323Author(s): Haodong Wu, Zexian Wang, Juan Yang, Lvping Fu, Shengli Jin, Yawei Li, Xinmei Hou, Yajie Dai",
-      "source": "Acta Materialia",
-      "category": "general",
-      "published": null,
-      "title_zh": "「藉助可解釋性機器學習評估低碳含量氧化鋁耐火材料的微觀力學行為：邁向數位材料的開發」勘誤表 [Acta Materialia 314 (2026) 122331]",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Corrigendum to “Equilibrium statistical mechanics of grain boundaries” [Acta Materialia 315 (2026) 122343]",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1359645426010438?dgcid=rss_sd_all",
-      "summary": "Publication date: 15 January 2027Source: Acta Materialia, Volume 323Author(s): Himanshu Joshi, Enrique Martinez, Giacomo Po, Nikhil Chandra Admal",
-      "source": "Acta Materialia",
-      "category": "general",
-      "published": null,
-      "title_zh": "「晶界平衡統計力學」勘誤表 [Acta Materialia 315 (2026) 122343]",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Exchange and magnetostatic interactions in additively manufactured nanocrystalline rare-earth-lean Nd–Fe–B permanent magnets",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1359645426010426?dgcid=rss_sd_all",
-      "summary": "Publication date: 15 January 2027Source: Acta Materialia, Volume 323Author(s): Lukas Schäfer, Priyatosh Sahoo, Kilian Schäfer, Franziska Scheibel, Esmaeil Adabifiroozjaei, Rebekka Hlawaty, Enrico Bruder, Holger…",
-      "source": "Acta Materialia",
-      "category": "general",
-      "published": null,
-      "title_zh": "積層製造的低稀土含量奈米晶釹鐵硼 (Nd–Fe–B) 永磁體的交換與靜磁相互作用",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Deciphering the strength-ductility synergy in a cryogenically treated near-β titanium alloy: The role of self-induced 〈c〉/〈c+a〉 dislocations and ω phase transformation",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1359645426010669?dgcid=rss_sd_all",
-      "summary": "Publication date: 15 January 2027Source: Acta Materialia, Volume 323Author(s): Wenhao Liu, Jueyi Qi, Bohua Zhang, Zibo Zhao, Yujing Liu, Xie Zhang, Anjun Mo, Longqing Chen, Yanjun Hao, Jun Zhu, Kai Sheng, Ningrui Wang,…",
-      "source": "Acta Materialia",
-      "category": "general",
-      "published": null,
-      "title_zh": "解讀經低溫處理的近 β 鈦合金中強度與延展性之間的協同效應：自發性 〈c〉/〈c+a〉 位錯與 ω 相變態的作用",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Electron orbital reconstruction endows asymmetric adsorption on anodes for ultra-stable aluminum batteries",
-      "link": "https://www.sciencedirect.com/science/article/pii/S135964542601058X?dgcid=rss_sd_all",
-      "summary": "Publication date: 15 January 2027Source: Acta Materialia, Volume 323Author(s): Mingming Xie, Pengcheng Liu, Ruian Hu, Jinshu Wang, Wenpeng Cao, Yongde Long, Yuxiang Hu",
-      "source": "Acta Materialia",
-      "category": "general",
-      "published": null,
-      "title_zh": "電子軌域重構為超穩定鋁電池的負極帶來非對稱吸附能力",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "From anisotropy to shrinkage: Origin of recoverability in mixed-alkali metaphosphate glasses",
-      "link": "https://www.sciencedirect.com/science/article/pii/S1359645426010517?dgcid=rss_sd_all",
-      "summary": "Publication date: 15 January 2027Source: Acta Materialia, Volume 323Author(s): Shingo Urata, Federica Lodesani, Jun Endo, Seiji Inaba",
-      "source": "Acta Materialia",
-      "category": "general",
-      "published": null,
-      "title_zh": "從各向異性到收縮：混合鹼性偏磷酸鹽玻璃可恢復性的起源",
-      "image": null,
-      "image_checked": true
-    },
-    {
-      "title": "Chemical short-range order regulates grain-boundary-mediated incipient plasticity in CrCoNi",
-      "link": "https://www.sciencedirect.com/science/article/pii/S135964542601075X?dgcid=rss_sd_all",
-      "summary": "Publication date: 15 January 2027Source: Acta Materialia, Volume 323Author(s): Yang Yang, Yicheng Guo, Guangya Li, Xiangdong Ding, Hongxiang Zong, Xun-Li Wang, Jiahui Liu, Jun Sun",
-      "source": "Acta Materialia",
-      "category": "general",
-      "published": null,
-      "title_zh": "化學短程有序性調節 CrCoNi 中由晶界介導的初始塑性",
       "image": null,
       "image_checked": true
     }
